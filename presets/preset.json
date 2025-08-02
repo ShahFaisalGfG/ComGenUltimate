@@ -1,0 +1,6 @@
+{
+    "charset": "abc123",
+    "length": 6,
+    "chunk_size": 5000000,
+    "prefix": "my_project_combinations"
+}
